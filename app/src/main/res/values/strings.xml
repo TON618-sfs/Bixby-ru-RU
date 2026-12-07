@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bixby-ru-RU</string>
+    <string name="subtitle">Голосовой мост для Samsung Bixby: говорите по-русски — команда уйдёт в Bixby текстом.</string>
+
+    <!-- Buttons -->
+    <string name="btn_retry">Повторить</string>
+    <string name="btn_send_bixby">В Bixby</string>
+
+    <!-- Statuses -->
+    <string name="status_idle">Нажмите микрофон и произнесите команду</string>
+    <string name="status_listening">Слушаю русскую речь…</string>
+    <string name="status_done">Распознавание завершено — проверьте текст</string>
+    <string name="status_error">Ошибка распознавания</string>
+    <string name="status_permission">Ожидание разрешения на микрофон…</string>
+
+    <string name="transcript_hint">Распознанный текст появится здесь. Можно отредактировать вручную.</string>
+
+    <!-- Recognition errors -->
+    <string name="err_permission">Нет разрешения на запись звука. Нажмите микрофон ещё раз и разрешите доступ.</string>
+    <string name="err_engine_unavailable">Движок распознавания речи недоступен. Установите или включите сервис Google / Samsung Voice Recognition в настройках системы.</string>
+    <string name="err_language_unavailable">Системный движок распознавания не поддерживает русский язык (ru-RU). Попробуйте установить языковой пакет или добавить поддержку Vosk/Whisper.</string>
+    <string name="err_no_match">Речь не распознана. Говорите громче и чётче, затем повторите.</string>
+    <string name="err_network">Ошибка сети при распознавании. Проверьте интернет-соединение.</string>
+    <string name="err_audio">Ошибка микрофона. Возможно, микрофон занят другим приложением.</string>
+    <string name="err_service_crashed">Сервис распознавания недоступен или завис. Повторите попытку.</string>
+    <string name="err_client">Распознавание прервано. Повторите попытку.</string>
+    <string name="err_unknown">Неизвестная ошибка распознавания.</string>
+
+    <!-- Bixby hand-off notices (honest outcomes only) -->
+    <string name="notice_empty_command">Сначала продиктуйте или введите команду.</string>
+    <string name="notice_delivered">Команда передана в Bixby.</string>
+    <string name="notice_opened_copied">Bixby открыт, но прямой передачи текста нет. Команда скопирована в буфер обмена — вставьте её в поле ввода Bixby.</string>
+    <string name="notice_opened_manual">Bixby открыт, но передать и скопировать текст не удалось. Введите команду вручную.</string>
+    <string name="notice_bixby_missing_copied">Bixby не найден на устройстве. Команда скопирована в буфер обмена.</string>
+    <string name="notice_bixby_missing">Bixby не найден на устройстве, а буфер обмена недоступен. Скопируйте текст из поля вручную.</string>
+
+    <string name="privacy_note">Аудио обрабатывается только средствами устройства/системного сервиса. Приложение не отправляет записи на свои серверы и не сохраняет историю команд.</string>
+</resources>

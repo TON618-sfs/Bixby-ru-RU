@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Recording the user's voice locally for on-device speech recognition -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Needed to launch Bixby / assistant activities from this app on Android 11+ -->
+    <queries>
+        <!-- Generic "assistant" intent (handled by Google Assistant, Samsung Bixby, etc.) -->
+        <intent>
+            <action android:name="android.intent.action.ASSIST" />
+        </intent>
+        <!-- System text-input assistant UI used as a fallback entry point -->
+        <intent>
+            <action android:name="android.intent.action.SHOW_APP_INFO" />
+        </intent>
+        <!-- Speech recognition service discovery -->
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <!-- Explicitly known Samsung packages we try to open -->
+        <package android:name="com.samsung.android.bixby.agent" />
+        <package android:name="com.samsung.android.app.bixby" />
+        <package android:name="com.samsung.android.bixby" />
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BixbyRuRU">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.BixbyRuRU">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
